@@ -7,9 +7,6 @@
 /* On the Privacy Dashboard popup, the text for the header when we have blocked some trackers this week. This is going to have, above it, in bold letters, the number of trackers blocked this week. */
 "PrivacyDashboard.HeaderLabel.v155" = "Sledilci, blokirani ta teden";
 
-/* On the Privacy Dashboard popup, the text for the header of the popup, in the case where we have not yet blocked any trackers yet. The placeholder %@ will be the app name, Firefox. */
-"PrivacyDashboard.HeaderLabelForNoTrackersBlocked.v155" = "%@ med brskanjem blokira sledilce; tukaj jih boste lahko videli.";
-
 /* On the Privacy Dashboard popup, the title text for the bar & label showing how many social media trackers we've blocked. */
 "PrivacyDashboard.SocialTrackers.v155" = "Sledilci družbenih omrežij";
 

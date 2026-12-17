@@ -23,7 +23,7 @@
 "Addresses.Settings.UseSavedAddressFromKeyboard.v124" = "Utilizar endereço guardado";
 
 /* Accessibility label for the add button in autofill settings screen. Pressing this button presents a modal that allows users to add a card by entering the credit card information. */
-"CreditCard.Settings.AddCard.AccessibilityLabel.v121" = "Adicionar Cartão";
+"CreditCard.Settings.AddCard.AccessibilityLabel.v121" = "Adicionar cartão";
 
 /* Description label for when there are no credit cards shown in credit card list in autofill settings screen. */
 "CreditCard.Settings.EmptyListDescription.v112" = "Guarde, com segurança, as informações do seu cartão para finalizar a sua próxima compra mais rapidamente.";
@@ -170,13 +170,16 @@
 "Settings.Autoplay.SettingsTitle.v137" = "Reprodução automática";
 
 /* Description text for the Ad Blocker toggle in the Browsing settings page, explaining its purpose and a tip for troubleshooting broken sites. */
-"Settings.Browsing.AdBlocker.Description.v155" = "Reduz anúncios e trackers relacionados com anúncios. Se um site parecer com problemas, tente desativar esta opção.";
+"Settings.Browsing.AdBlocker.Description.v155" = "Reduz anúncios e rastreadores relacionados com anúncios. Se um site parecer com problemas, tente desativar esta opção.";
 
 /* Link text below the Ad Blocker toggle description that opens a support page with more information. */
 "Settings.Browsing.AdBlocker.LearnMore.v155" = "Saber mais";
 
 /* Title for the Ad Blocker toggle in the Browsing settings page. */
-"Settings.Browsing.AdBlocker.Title.v155" = "Bloqueador de anúncios";
+"Settings.Browsing.AdBlocker.Title.v155" = "Bloqueador de Anúncios";
+
+/* Title for the Background Audio toggle in the Browsing settings page. When enabled, audio from web pages continues playing after the app is backgrounded. */
+"Settings.Browsing.BackgroundAudio.Title.v156" = "Áudio em Segundo Plano";
 
 /* Title for the Block Ads toggle in the Browsing settings page. When enabled, the app blocks advertisements. */
 "Settings.Browsing.BlockAds.Title.v153" = "Bloquear anúncios";
@@ -245,7 +248,7 @@
 "Settings.Notifications.TurnOnNotificationsTitle.v112" = "Ativar as notificações";
 
 /* Show Firefox Browser Privacy Notice page from the Privacy section in the settings. See https://www.mozilla.org/privacy/firefox/ */
-"Settings.PrivacyNotice.Title.v137" = "Informação de privacidade.";
+"Settings.PrivacyNotice.Title.v137" = "Informação de privacidade";
 
 /* Title for a link that explains what Mozilla means by Rollouts */
 "Settings.Rollouts.Link.v148" = "Saber mais";
